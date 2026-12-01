@@ -5,21 +5,21 @@
 class Esquadro < Formula
   desc "Generate Go projects from a model, with blueprints"
   homepage "https://patrickluzdev.github.io/esquadro/"
-  version "0.16.0"
+  version "0.16.1"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/patrickluzdev/esquadro/releases/download/v0.16.0/esquadro_0.16.0_darwin_amd64.tar.gz"
-      sha256 "c6b607ac98293abe8998a3dd078029028121d83aed25e398b38758a7555f80a8"
+      url "https://github.com/patrickluzdev/esquadro/releases/download/v0.16.1/esquadro_0.16.1_darwin_amd64.tar.gz"
+      sha256 "dce16cd17477d1f5a2db4d49b6faf6ffb30e5d793f8b8fec0e9750685dac1077"
 
       define_method(:install) do
         bin.install "esquadro"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/patrickluzdev/esquadro/releases/download/v0.16.0/esquadro_0.16.0_darwin_arm64.tar.gz"
-      sha256 "50a19ad28b81ba1ce86a707086d42d1cec7f92da8c17c3689582911e613de78b"
+      url "https://github.com/patrickluzdev/esquadro/releases/download/v0.16.1/esquadro_0.16.1_darwin_arm64.tar.gz"
+      sha256 "fd893c3715d626da7e6b592d4c0b563244678c12d3c1bd8c8bb53d48d900b545"
 
       define_method(:install) do
         bin.install "esquadro"
@@ -29,15 +29,15 @@ class Esquadro < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/patrickluzdev/esquadro/releases/download/v0.16.0/esquadro_0.16.0_linux_amd64.tar.gz"
-      sha256 "9f41603d4d41a40326ca21bdf5000f70eb86f7d9a3b22672f2d8556251e66b10"
+      url "https://github.com/patrickluzdev/esquadro/releases/download/v0.16.1/esquadro_0.16.1_linux_amd64.tar.gz"
+      sha256 "6699a051bc715868096f7d86bf0fffb580be0e2707c13287d02fc921336e458e"
       define_method(:install) do
         bin.install "esquadro"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/patrickluzdev/esquadro/releases/download/v0.16.0/esquadro_0.16.0_linux_arm64.tar.gz"
-      sha256 "0cc3422f3a0a75e2da34dc0fdebc7faad8b64111195490cf4f6a3be302b3701d"
+      url "https://github.com/patrickluzdev/esquadro/releases/download/v0.16.1/esquadro_0.16.1_linux_arm64.tar.gz"
+      sha256 "2d037db144647c0482f3b8e44290f877c07964823b555359da7d90aff2eae4e5"
       define_method(:install) do
         bin.install "esquadro"
       end
